@@ -1,6 +1,6 @@
 // Sayback Island – spanyol – service worker
-// Spanyol V5
-const CACHE = 'spanyolsziget-v5-1';
+// Spanyol V6
+const CACHE = 'spanyolsziget-v6-1';
 const SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
@@ -25,7 +25,8 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.origin === location.origin && url.pathname.includes('/nemet/')) return; // a német gyakorló a sajátját intézi
-  if (url.hostname.endsWith('supabase.co')) return; // felhő: mindig hálózat
+  if (url.hostname.endsWith('supabase.co')) return;
+  if (url.pathname.includes('/olvasokonyv/')) return; // V84: könyv és hangfájlok – a böngésző saját gyorsítótára (Range-kérések!) // felhő: mindig hálózat
   if (req.mode === 'navigate') {
     e.respondWith((async () => {
       try {
