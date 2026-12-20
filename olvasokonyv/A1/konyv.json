@@ -1,0 +1,745 @@
+{
+ "title": "El libro rojo",
+ "title_hu": "A piros könyv",
+ "level": "A1",
+ "lang": "es",
+ "version": 1,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "El libro del Rastro",
+   "title_hu": "A könyv a Rastróról",
+   "sents": [
+    [
+     "Me llamo Marta, tengo dieciséis años y vivo en Madrid.",
+     "Martának hívnak, tizenhat éves vagyok, és Madridban élek."
+    ],
+    [
+     "Vivo en un piso pequeño en el centro, con mi familia.",
+     "Egy kis lakásban lakom a belvárosban, a családommal."
+    ],
+    [
+     "Mi madre, Carmen, tiene una pastelería cerca de la Plaza Mayor.",
+     "Anyukámnak, Carmennek, cukrászdája van a Plaza Mayor közelében."
+    ],
+    [
+     "Hace los mejores pasteles de la ciudad, y lo dice todo el barrio.",
+     "Ő készíti a város legjobb süteményeit, és ezt az egész környék mondja."
+    ],
+    [
+     "Mi padre, Javier, es taxista y conoce todas las calles de Madrid.",
+     "Apukám, Javier, taxis, és ismeri Madrid összes utcáját."
+    ],
+    [
+     "Mi hermano Dani tiene trece años y siempre está con el móvil.",
+     "Az öcsém, Dani, tizenhárom éves, és mindig a mobilját nyomkodja."
+    ],
+    [
+     "Hace fotos de todo: de la comida, de la gente, de los gatos de la calle.",
+     "Mindenről fényképez: az ételről, az emberekről, az utcai macskákról."
+    ],
+    [
+     "¿Y yo? A mí me encantan las novelas policíacas.",
+     "És én? Én imádom a krimiket."
+    ],
+    [
+     "Leo una novela a la semana, a veces dos.",
+     "Hetente olvasok egy regényt, néha kettőt."
+    ],
+    [
+     "Quiero ser escritora, como Agatha Christie.",
+     "Írónő szeretnék lenni, mint Agatha Christie."
+    ],
+    [
+     "Este verano tenemos un plan especial: un viaje por España.",
+     "Idén nyáron különleges tervünk van: egy utazás Spanyolországban."
+    ],
+    [
+     "Primero Toledo, después Granada y Sevilla, y al final Barcelona.",
+     "Először Toledo, aztán Granada és Sevilla, a végén pedig Barcelona."
+    ],
+    [
+     "En Sevilla viven mis abuelos, y en Barcelona vive mi tía.",
+     "Sevillában laknak a nagyszüleim, Barcelonában pedig a nagynéném."
+    ],
+    [
+     "Pero esta historia no empieza en el viaje.",
+     "De ez a történet nem az utazáson kezdődik."
+    ],
+    [
+     "Empieza un domingo por la mañana, en el Rastro.",
+     "Egy vasárnap délelőtt kezdődik, a Rastrón."
+    ],
+    [
+     "El Rastro es un mercado muy grande y muy antiguo de Madrid.",
+     "A Rastro egy nagyon nagy és nagyon régi madridi piac."
+    ],
+    [
+     "Los domingos hay mucha gente, música y cosas viejas: libros, lámparas, zapatos, platos...",
+     "Vasárnaponként sok ember van ott, zene és régi holmik: könyvek, lámpák, cipők, tányérok..."
+    ],
+    [
+     "Mi madre siempre busca libros de cocina antiguos.",
+     "Anyukám mindig régi szakácskönyveket keres."
+    ],
+    [
+     "Dice que en los libros viejos hay recetas que nadie conoce.",
+     "Azt mondja, a régi könyvekben olyan receptek vannak, amelyeket senki sem ismer."
+    ],
+    [
+     "Ese domingo hace mucho calor.",
+     "Azon a vasárnapon nagyon meleg van."
+    ],
+    [
+     "Dani tiene sed y yo tengo hambre.",
+     "Dani szomjas, én pedig éhes vagyok."
+    ],
+    [
+     "—Diez minutos más —dice mi madre—. Solo diez minutos.",
+     "– Még tíz perc – mondja anyukám. – Csak tíz perc."
+    ],
+    [
+     "En una mesa pequeña, al lado de una farmacia, hay un señor mayor con muchos libros.",
+     "Egy kis asztalnál, egy patika mellett, egy idős úr ül sok könyvvel."
+    ],
+    [
+     "Mi madre ve un libro rojo, muy viejo, y lo abre.",
+     "Anyukám meglát egy piros, nagyon régi könyvet, és kinyitja."
+    ],
+    [
+     "En la primera página dice, a mano: «Recetas de Isabel Romero. Sevilla, 1961».",
+     "Az első oldalon kézzel írva ez áll: „Isabel Romero receptjei. Sevilla, 1961.”"
+    ],
+    [
+     "—¡Mira, Marta! —dice—. Recetas de pasteles andaluces, escritas a mano.",
+     "– Nézd, Marta! – mondja. – Andalúz sütemények receptjei, kézzel írva."
+    ],
+    [
+     "—¿Cuánto cuesta? —pregunta mi madre.",
+     "– Mennyibe kerül? – kérdezi anyukám."
+    ],
+    [
+     "—Cinco euros —dice el señor.",
+     "– Öt euró – mondja az úr."
+    ],
+    [
+     "Mi madre paga y pone el libro en su bolso, muy contenta.",
+     "Anyukám fizet, és nagyon boldogan beteszi a könyvet a táskájába."
+    ],
+    [
+     "Pero en ese momento llega un hombre alto, con gafas de sol y un sombrero negro.",
+     "De abban a pillanatban odajön egy magas férfi, napszemüvegben és fekete kalapban."
+    ],
+    [
+     "Mira el libro en el bolso de mi madre y se pone nervioso.",
+     "Ránéz a könyvre anyukám táskájában, és ideges lesz."
+    ],
+    [
+     "—Perdone, señora. Ese libro es para mí. Lo busco desde hace meses.",
+     "– Elnézést, asszonyom. Az a könyv nekem kell. Hónapok óta keresem."
+    ],
+    [
+     "—Lo siento —dice mi madre—, pero ya lo he comprado.",
+     "– Sajnálom – mondja anyukám –, de már megvettem."
+    ],
+    [
+     "—Le doy cincuenta euros por él.",
+     "– Ötven eurót adok érte."
+    ],
+    [
+     "Mi madre lo mira con sorpresa. ¿Cincuenta euros por un libro de cinco?",
+     "Anyukám meglepetten néz rá. Ötven euró egy öteurós könyvért?"
+    ],
+    [
+     "—No, gracias. Es para mi pastelería.",
+     "– Nem, köszönöm. A cukrászdámnak kell."
+    ],
+    [
+     "—Cien euros. Doscientos.",
+     "– Száz euró. Kétszáz."
+    ],
+    [
+     "Dani deja el móvil. Yo cierro mi novela. Esto es muy interesante.",
+     "Dani leteszi a mobilt. Én becsukom a regényemet. Ez nagyon érdekes."
+    ],
+    [
+     "—No está en venta —dice mi madre, y sonríe.",
+     "– Nem eladó – mondja anyukám, és mosolyog."
+    ],
+    [
+     "El hombre no sonríe. Se va rápido, sin decir adiós.",
+     "A férfi nem mosolyog. Gyorsan elmegy, el sem köszön."
+    ],
+    [
+     "Pero antes nos mira a todos, uno a uno, como para no olvidar nuestras caras.",
+     "De előtte mindannyiunkra ránéz, egyenként, mintha meg akarná jegyezni az arcunkat."
+    ],
+    [
+     "Dani, claro, le hace una foto.",
+     "Dani persze lefényképezi."
+    ],
+    [
+     "—¿Quién es ese hombre? —pregunto.",
+     "– Ki ez a férfi? – kérdezem."
+    ],
+    [
+     "—No sé —dice mi madre—. Un coleccionista, quizás. En el Rastro hay gente muy rara.",
+     "– Nem tudom – mondja anyukám. – Talán egy gyűjtő. A Rastrón nagyon furcsa emberek vannak."
+    ],
+    [
+     "Volvemos a casa en metro.",
+     "Metróval megyünk haza."
+    ],
+    [
+     "En casa, mi padre está cocinando paella, porque el domingo cocina él.",
+     "Otthon apukám paellát főz, mert vasárnap ő főz."
+    ],
+    [
+     "Durante la comida, hablamos del hombre del sombrero negro.",
+     "Ebéd közben a fekete kalapos férfiról beszélgetünk."
+    ],
+    [
+     "—¿Doscientos euros? —dice mi padre—. ¡Pues vende el libro, Carmen!",
+     "– Kétszáz euró? – mondja apukám. – Hát add el a könyvet, Carmen!"
+    ],
+    [
+     "Todos nos reímos.",
+     "Mindannyian nevetünk."
+    ],
+    [
+     "Por la tarde, mi madre se sienta en el sofá con el libro rojo y un café.",
+     "Délután anyukám leül a kanapéra a piros könyvvel és egy kávéval."
+    ],
+    [
+     "Yo me siento a su lado.",
+     "Én leülök mellé."
+    ],
+    [
+     "Las recetas son preciosas: tartas, galletas, dulces de Navidad...",
+     "A receptek gyönyörűek: torták, kekszek, karácsonyi édességek..."
+    ],
+    [
+     "Entre las páginas hay fotos viejas en blanco y negro y flores secas.",
+     "A lapok között régi fekete-fehér fényképek és szárított virágok vannak."
+    ],
+    [
+     "En la última página, la letra es diferente: es rápida y nerviosa.",
+     "Az utolsó oldalon más a kézírás: gyors és ideges."
+    ],
+    [
+     "No es una receta. Es una lista de ciudades: «Toledo – Granada – Sevilla – Barcelona».",
+     "Ez nem recept. Ez egy lista városokról: „Toledo – Granada – Sevilla – Barcelona.”"
+    ],
+    [
+     "—¡Mamá! —digo—. ¡Son las ciudades de nuestro viaje!",
+     "– Anya! – mondom. – Ezek az utazásunk városai!"
+    ],
+    [
+     "Mi madre no dice nada. Mira el libro con atención.",
+     "Anyukám nem szól semmit. Figyelmesen nézi a könyvet."
+    ],
+    [
+     "Cuando cierra el libro, algo cae al suelo con un pequeño ruido.",
+     "Amikor becsukja a könyvet, valami kis zajjal a földre esik."
+    ],
+    [
+     "Es una llave pequeña y antigua, de metal oscuro.",
+     "Egy kicsi, régi kulcs, sötét fémből."
+    ],
+    [
+     "Con la llave hay un papel. Dice: «Toledo. Calle del Ángel, 3. Para Elena».",
+     "A kulcs mellett egy cetli van. Ez áll rajta: „Toledo. Calle del Ángel 3. Elenának.”"
+    ],
+    [
+     "—¿Quién es Elena? —pregunta Dani.",
+     "– Ki az az Elena? – kérdezi Dani."
+    ],
+    [
+     "Nadie lo sabe.",
+     "Senki sem tudja."
+    ],
+    [
+     "Esa noche, a las doce, suena el teléfono de casa.",
+     "Aznap éjjel tizenkettőkor megszólal az otthoni telefon."
+    ],
+    [
+     "Mi padre contesta. Al otro lado, una voz de hombre dice despacio:",
+     "Apukám veszi fel. A vonal másik végén egy férfihang lassan azt mondja:"
+    ],
+    [
+     "—Ustedes tienen mi libro. Y yo sé dónde viven.",
+     "– Önöknél van a könyvem. És én tudom, hol laknak."
+    ]
+   ],
+   "words": [
+    {
+     "w": "el sombrero",
+     "hu": "kalap",
+     "pr": "szom-BRE-ro",
+     "mem": "„som-bré”: a kalapos férfi olyan sötét, mint a som – a sombrero minden kalap neve spanyolul."
+    },
+    {
+     "w": "las gafas de sol",
+     "hu": "napszemüveg",
+     "pr": "GA-fasz de SZOL",
+     "mem": "„gaffos szól”: a napszemüveges férfi gaffot szól, mindenki rá néz."
+    },
+    {
+     "w": "sonreír (sonríe)",
+     "hu": "mosolyogni (mosolyog)",
+     "pr": "szon-re-ÍR (szon-RÍ-e)",
+     "mem": "„szon-rí”: Carmen mosolyog, a férfi nem – ő inkább rí (sír)."
+    },
+    {
+     "w": "el barrio",
+     "hu": "városrész, környék",
+     "pr": "BAR-rjo",
+     "mem": "„bár-rió”: a környék bárjában egész nap zajlik a rió (buli)."
+    },
+    {
+     "w": "olvidar",
+     "hu": "elfelejteni",
+     "pr": "ol-bi-DAR",
+     "mem": "„olvad a dár”: a fagyi elolvad, a dárdát elfelejtem – minden elfelejtődik."
+    },
+    {
+     "w": "raro (rara)",
+     "hu": "furcsa",
+     "pr": "RA-ro",
+     "mem": "„ráró”: furcsa ember rója a köröket a piacon."
+    },
+    {
+     "w": "vender (vende)",
+     "hu": "eladni (add el)",
+     "pr": "ben-DER (BEN-de)",
+     "mem": "„bent dér”: a bolt bent dérrel teli – gyorsan el kell adni mindent."
+    },
+    {
+     "w": "reírse (nos reímos)",
+     "hu": "nevetni (nevetünk)",
+     "pr": "re-ÍR-sze (nosz re-Í-mosz)",
+     "mem": "„rí-mos”: annyit nevetünk, hogy már rí (sír) a szemünk, és mosolygunk."
+    },
+    {
+     "w": "la flor (las flores)",
+     "hu": "virág",
+     "pr": "FLOR",
+     "mem": "rokon: flóra – a virágok világa."
+    },
+    {
+     "w": "seco (secas)",
+     "hu": "száraz",
+     "pr": "SZE-ko",
+     "mem": "„szék-kó”: a szárított virág olyan száraz, mint egy régi szék."
+    },
+    {
+     "w": "último",
+     "hu": "utolsó",
+     "pr": "UL-ti-mo",
+     "mem": "rokon: ultimátum – az utolsó szó."
+    },
+    {
+     "w": "caer (cae)",
+     "hu": "esni, leesni (leesik)",
+     "pr": "ka-ER (KA-e)",
+     "mem": "„kaa-e!”: kaa! – és már esik is a kulcs a földre."
+    },
+    {
+     "w": "el ruido",
+     "hu": "zaj",
+     "pr": "RUJ-do",
+     "mem": "„ruj-dó”: egy rossz dob zaja dübörög – ruj-dó, ruj-dó!"
+    },
+    {
+     "w": "oscuro",
+     "hu": "sötét",
+     "pr": "osz-KU-ro",
+     "mem": "„oszkár-kúr”: Oszkár sötétben kúrálja magát."
+    },
+    {
+     "w": "la voz",
+     "hu": "hang (emberi)",
+     "pr": "BOSZ",
+     "mem": "„bosszús”: a telefonban bosszús hang szól."
+    }
+   ],
+   "quiz": [
+    "¿Qué tiene la madre de Marta cerca de la Plaza Mayor?",
+    "¿Qué compra la madre en el Rastro y cuánto cuesta?",
+    "¿Cuánto dinero ofrece el hombre del sombrero negro?",
+    "¿Qué hay en la última página del libro rojo?",
+    "¿Qué dice la voz por teléfono?"
+   ]
+  },
+  {
+   "n": 2,
+   "title": "El coche negro",
+   "title_hu": "A fekete autó",
+   "sents": [
+    [
+     "Mi padre deja el teléfono y nos mira.",
+     "Apukám leteszi a telefont, és ránk néz."
+    ],
+    [
+     "—¿Quién ha llamado? —pregunta mi madre.",
+     "– Ki telefonált? – kérdezi anyukám."
+    ],
+    [
+     "—No sé. Un hombre. Dice que tenemos su libro.",
+     "– Nem tudom. Egy férfi. Azt mondja, nálunk van a könyve."
+    ],
+    [
+     "—¡El hombre del sombrero! —digo yo.",
+     "– A kalapos férfi! – mondom én."
+    ],
+    [
+     "—¿Y cómo sabe nuestro número? ¿Y dónde vivimos? —pregunta mi madre.",
+     "– És honnan tudja a számunkat? És hogy hol lakunk? – kérdezi anyukám."
+    ],
+    [
+     "Nadie tiene una respuesta.",
+     "Senkinek sincs válasza."
+    ],
+    [
+     "Mi padre cierra la puerta con llave y apaga la luz.",
+     "Apukám kulcsra zárja az ajtót, és lekapcsolja a villanyt."
+    ],
+    [
+     "Pero yo no puedo dormir.",
+     "De én nem tudok aludni."
+    ],
+    [
+     "Pienso en el libro, en la llave y en Elena.",
+     "A könyvre, a kulcsra és Elenára gondolok."
+    ],
+    [
+     "Leo novelas policíacas desde los diez años, y sé una cosa: esto no es normal.",
+     "Tízéves korom óta olvasok krimiket, és egy dolgot tudok: ez nem normális."
+    ],
+    [
+     "A las tres de la mañana oigo un ruido en la calle.",
+     "Hajnali háromkor zajt hallok az utcán."
+    ],
+    [
+     "Miro por la ventana.",
+     "Kinézek az ablakon."
+    ],
+    [
+     "Delante de la pastelería de mi madre hay un coche negro.",
+     "Anyukám cukrászdája előtt egy fekete autó áll."
+    ],
+    [
+     "Dentro hay una persona, pero no veo su cara.",
+     "Ül benne valaki, de nem látom az arcát."
+    ],
+    [
+     "El coche espera diez minutos, quince, veinte.",
+     "Az autó vár tíz percet, tizenötöt, húszat."
+    ],
+    [
+     "Después se va despacio.",
+     "Aztán lassan elhajt."
+    ],
+    [
+     "Por la mañana, bajamos todos a la pastelería.",
+     "Reggel mindannyian lemegyünk a cukrászdába."
+    ],
+    [
+     "Mi madre abre la puerta, enciende la luz... y se queda en silencio.",
+     "Anyukám kinyitja az ajtót, felkapcsolja a villanyt... és elhallgat."
+    ],
+    [
+     "Todo está en el suelo: los libros de recetas, los papeles, las cajas.",
+     "Minden a földön van: a receptkönyvek, a papírok, a dobozok."
+    ],
+    [
+     "Pero no falta nada: ni el dinero, ni la máquina de café, ni los pasteles.",
+     "De nem hiányzik semmi: sem a pénz, sem a kávégép, sem a sütemények."
+    ],
+    [
+     "—Buscan el libro rojo —digo—. Y no está aquí.",
+     "– A piros könyvet keresik – mondom. – És az nincs itt."
+    ],
+    [
+     "Es verdad: el libro está en casa, en el bolso de mi madre.",
+     "Ez igaz: a könyv otthon van, anyukám táskájában."
+    ],
+    [
+     "Esta vez mi padre llama a la policía.",
+     "Ezúttal apukám felhívja a rendőrséget."
+    ],
+    [
+     "Una hora después llega una policía joven, la inspectora Ruiz.",
+     "Egy órával később megérkezik egy fiatal rendőrnő, Ruiz felügyelő."
+    ],
+    [
+     "Escucha la historia con paciencia y escribe todo en un cuaderno.",
+     "Türelmesen meghallgatja a történetet, és mindent leír egy füzetbe."
+    ],
+    [
+     "—¿Puedo ver el libro? —pregunta.",
+     "– Megnézhetem a könyvet? – kérdezi."
+    ],
+    [
+     "Mi madre le da el libro rojo y la llave.",
+     "Anyukám odaadja neki a piros könyvet és a kulcsot."
+    ],
+    [
+     "La inspectora lo mira con atención.",
+     "A felügyelő figyelmesen megnézi."
+    ],
+    [
+     "—Isabel Romero... —dice—. Conozco ese nombre.",
+     "– Isabel Romero... – mondja. – Ismerem ezt a nevet."
+    ],
+    [
+     "—¿Quién es? —pregunto.",
+     "– Ki az? – kérdezem."
+    ],
+    [
+     "—Una pastelera muy famosa de Sevilla. Murió el año pasado, muy mayor.",
+     "– Egy nagyon híres sevillai cukrász. Tavaly halt meg, nagyon idősen."
+    ],
+    [
+     "La inspectora hace fotos del libro y de la llave.",
+     "A felügyelő lefényképezi a könyvet és a kulcsot."
+    ],
+    [
+     "—Pueden tener el libro —dice—. Pero, por favor, tengan cuidado.",
+     "– A könyv maradhat önöknél – mondja. – De kérem, legyenek óvatosak."
+    ],
+    [
+     "—Y si ven a ese hombre, llámenme.",
+     "– És ha meglátják azt a férfit, hívjanak fel."
+    ],
+    [
+     "Nos da su tarjeta y se va.",
+     "Odaadja a névjegykártyáját, és elmegy."
+    ],
+    [
+     "—Bueno —dice mi padre—, ¿y el viaje?",
+     "– Na jó – mondja apukám –, és az utazás?"
+    ],
+    [
+     "Nuestro viaje empieza mañana. Tenemos el hotel en Toledo, los billetes de tren a Granada, todo.",
+     "Az utazásunk holnap kezdődik. Megvan a szállodánk Toledóban, a vonatjegyeink Granadába, minden."
+    ],
+    [
+     "—Vamos de viaje —dice mi madre—. Es mejor no estar en Madrid estos días.",
+     "– Elutazunk – mondja anyukám. – Jobb, ha ezekben a napokban nem vagyunk Madridban."
+    ],
+    [
+     "Pero yo sé otra cosa: mi madre quiere ver la Calle del Ángel.",
+     "De én mást is tudok: anyukám látni akarja a Calle del Ángelt."
+    ],
+    [
+     "Lo veo en sus ojos.",
+     "Látom a szemén."
+    ],
+    [
+     "Por la tarde, Dani entra en mi habitación con el móvil.",
+     "Délután Dani bejön a szobámba a mobiljával."
+    ],
+    [
+     "—Marta, mira esta foto.",
+     "– Marta, nézd ezt a képet."
+    ],
+    [
+     "Es la foto del Rastro: el hombre del sombrero negro, con gafas de sol.",
+     "Ez a Rastrón készült kép: a fekete kalapos férfi, napszemüvegben."
+    ],
+    [
+     "—Ya la conozco —digo.",
+     "– Már ismerem – mondom."
+    ],
+    [
+     "—No, mira detrás de él.",
+     "– Nem, nézd, mi van mögötte."
+    ],
+    [
+     "Detrás del hombre, al lado de la farmacia, hay una chica.",
+     "A férfi mögött, a patika mellett, egy lány áll."
+    ],
+    [
+     "Tiene unos veinte años, el pelo corto y un jersey amarillo.",
+     "Körülbelül húszéves, rövid hajú, és sárga pulóver van rajta."
+    ],
+    [
+     "No mira los libros. Mira al hombre del sombrero.",
+     "Nem a könyveket nézi. A kalapos férfit nézi."
+    ],
+    [
+     "—Y ahora mira esta —dice Dani.",
+     "– És most nézd ezt – mondja Dani."
+    ],
+    [
+     "Es una foto de esta mañana, desde nuestro balcón.",
+     "Ez egy ma reggeli kép, az erkélyünkről."
+    ],
+    [
+     "Abajo, en la calle, delante de la pastelería, está la misma chica.",
+     "Lent, az utcán, a cukrászda előtt ugyanaz a lány áll."
+    ],
+    [
+     "Mira nuestra ventana.",
+     "A mi ablakunkat nézi."
+    ],
+    [
+     "—¿Es Elena? —pregunta Dani.",
+     "– Ő Elena? – kérdezi Dani."
+    ],
+    [
+     "—No sé —digo—. Pero es una buena pregunta.",
+     "– Nem tudom – mondom. – De jó kérdés."
+    ],
+    [
+     "Esa noche hago la maleta: ropa, mi novela, un cuaderno y un boli.",
+     "Aznap este bepakolok a bőröndbe: ruhák, a regényem, egy füzet és egy toll."
+    ],
+    [
+     "Mi madre pone el libro rojo y la llave en su bolso.",
+     "Anyukám a táskájába teszi a piros könyvet és a kulcsot."
+    ],
+    [
+     "A las nueve de la mañana salimos en el coche de mi padre hacia Toledo.",
+     "Reggel kilenckor elindulunk apukám autójával Toledo felé."
+    ],
+    [
+     "Toledo está muy cerca de Madrid: solo una hora en coche.",
+     "Toledo nagyon közel van Madridhoz: autóval csak egy óra."
+    ],
+    [
+     "Mi padre pone música y canta. Canta muy mal, pero está contento.",
+     "Apukám zenét kapcsol, és énekel. Nagyon rosszul énekel, de jókedvű."
+    ],
+    [
+     "Dani duerme. Mi madre lee el libro rojo otra vez.",
+     "Dani alszik. Anyukám újra a piros könyvet olvassa."
+    ],
+    [
+     "Yo miro por la ventana de atrás.",
+     "Én kinézek a hátsó ablakon."
+    ],
+    [
+     "Detrás de nosotros hay un coche negro.",
+     "Mögöttünk egy fekete autó jön."
+    ],
+    [
+     "Cuando vamos despacio, el coche negro va despacio. Cuando vamos rápido, va rápido.",
+     "Amikor lassan megyünk, a fekete autó is lassan megy. Amikor gyorsan, ő is gyorsan."
+    ],
+    [
+     "—Papá —digo en voz baja—, creo que nos siguen.",
+     "– Apa – mondom halkan –, szerintem követnek minket."
+    ],
+    [
+     "Mi padre mira por el espejo y deja de cantar.",
+     "Apukám belenéz a visszapillantó tükörbe, és abbahagyja az éneklést."
+    ],
+    [
+     "En ese momento, el coche negro se pone a nuestro lado, y su ventana se abre despacio.",
+     "Abban a pillanatban a fekete autó mellénk áll, és az ablaka lassan leereszkedik."
+    ]
+   ],
+   "words": [
+    {
+     "w": "la respuesta",
+     "hu": "válasz",
+     "pr": "resz-PUESZ-ta",
+     "mem": "„res-puszta”: a válasz helyén csak üres puszta van – senkinek sincs válasza."
+    },
+    {
+     "w": "oír (oigo)",
+     "hu": "hallani (hallok)",
+     "pr": "o-ÍR (OJ-go)",
+     "mem": "„oj, go!”: oj, hallok valamit – go, nézzük meg!"
+    },
+    {
+     "w": "esperar (espera)",
+     "hu": "várni (vár)",
+     "pr": "esz-pe-RAR (esz-PE-ra)",
+     "mem": "„eszpresszó-rára”: az autó vár, amíg kifő az eszpresszó."
+    },
+    {
+     "w": "la caja",
+     "hu": "doboz",
+     "pr": "KA-ha",
+     "mem": "„kaja”: a dobozban van a kaja – a sütemény."
+    },
+    {
+     "w": "faltar (falta)",
+     "hu": "hiányzik",
+     "pr": "fal-TAR (FAL-ta)",
+     "mem": "„falta”: a falról semmi sem hiányzik – a kép is ott lóg."
+    },
+    {
+     "w": "joven",
+     "hu": "fiatal",
+     "pr": "HO-ben",
+     "mem": "„hó-ben”: a fiatal rendőrnő a hóban is fut."
+    },
+    {
+     "w": "el cuaderno",
+     "hu": "füzet",
+     "pr": "kua-DER-no",
+     "mem": "„kvadrát-derék”: kockás (kvadrát) füzet a derekán."
+    },
+    {
+     "w": "tener cuidado",
+     "hu": "vigyázni, óvatosnak lenni",
+     "pr": "te-NER kuj-DA-do",
+     "mem": "„kuj-dadó”: a dadus mindig vigyáz a gyerekekre."
+    },
+    {
+     "w": "el ojo (los ojos)",
+     "hu": "szem",
+     "pr": "O-ho",
+     "mem": "„ó-hó!”: ó-hó, mit lát a szemem!"
+    },
+    {
+     "w": "el pelo",
+     "hu": "haj",
+     "pr": "PE-lo",
+     "mem": "„pelyhes”: a lány haja rövid és pelyhes."
+    },
+    {
+     "w": "corto",
+     "hu": "rövid",
+     "pr": "KOR-to",
+     "mem": "„kurta”: kurta, azaz rövid haj."
+    },
+    {
+     "w": "mismo (misma)",
+     "hu": "ugyanaz",
+     "pr": "MISZ-mo",
+     "mem": "„miss mó”: ugyanaz a miss (kisasszony) áll ott megint."
+    },
+    {
+     "w": "la maleta",
+     "hu": "bőrönd",
+     "pr": "ma-LE-ta",
+     "mem": "„ma letett”: ma letettem a bőröndöt – indulunk!"
+    },
+    {
+     "w": "seguir (siguen)",
+     "hu": "követni (követnek)",
+     "pr": "sze-GIR (SZI-gen)",
+     "mem": "„szegény ír”: szegény ír turistát mindenhová követik."
+    },
+    {
+     "w": "el espejo",
+     "hu": "tükör",
+     "pr": "esz-PE-ho",
+     "mem": "„eszpresszó-pehely”: a tükörben látom, hogy pehely ül az eszpresszómon."
+    }
+   ],
+   "quiz": [
+    "¿Qué ve Marta por la ventana a las tres de la mañana?",
+    "¿Qué pasa en la pastelería? ¿Falta algo?",
+    "¿Quién es la inspectora Ruiz y qué dice de Isabel Romero?",
+    "¿Qué hay en las fotos de Dani?",
+    "¿Qué pasa en el coche, de camino a Toledo?"
+   ]
+  }
+ ]
+}
