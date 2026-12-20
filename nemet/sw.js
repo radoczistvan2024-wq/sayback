@@ -1,6 +1,6 @@
 // Sayback Island – német – service worker
-// Német V6
-const CACHE = 'nemetsziget-v6-1';
+// Német V7
+const CACHE = 'nemetsziget-v7-1';
 const SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
