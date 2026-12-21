@@ -369,6 +369,16 @@
     "¿Cuánto dinero ofrece el hombre del sombrero negro?",
     "¿Qué hay en la última página del libro rojo?",
     "¿Qué dice la voz por teléfono?"
+   ],
+   "gram": [
+    {
+     "t": "Jelen idős mesélés",
+     "d": "Marta jelen időben meséli a történetet: Vivo en Madrid. Mi madre ve un libro y lo abre. – Magyarul is így mesélünk izgalmas történetet."
+    },
+    {
+     "t": "lo = azt",
+     "d": "A tárgyat helyettesíti, az ige elé kerül: lo abre (kinyitja), ya lo he comprado (már megvettem), nadie lo sabe."
+    }
    ]
   },
   {
@@ -739,6 +749,16 @@
     "¿Quién es la inspectora Ruiz y qué dice de Isabel Romero?",
     "¿Qué hay en las fotos de Dani?",
     "¿Qué pasa en el coche, de camino a Toledo?"
+   ],
+   "gram": [
+    {
+     "t": "hay vs. está",
+     "d": "hay = van (valami, újdonság): Delante de la pastelería hay un coche negro. está = hol van (ismert dolog): El libro está en casa."
+    },
+    {
+     "t": "Magázó felszólítás (usted / ustedes)",
+     "d": "Perdone (bocsásson meg), tengan cuidado (legyenek óvatosak), llámenme (hívjanak fel) – a rendőrnő és az idegen így beszél."
+    }
    ]
   }
  ]
