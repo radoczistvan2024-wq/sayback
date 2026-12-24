@@ -1,0 +1,761 @@
+{
+ "title": "Das blaue Notenheft",
+ "title_hu": "A kék kottafüzet",
+ "level": "A1",
+ "lang": "de",
+ "version": 1,
+ "chapters": [
+  {
+   "n": 1,
+   "title": "Der Flohmarkt im Mauerpark",
+   "title_hu": "A bolhapiac a Mauerparkban",
+   "sents": [
+    [
+     "Ich heiße Lena, ich bin sechzehn Jahre alt und wohne in Berlin.",
+     "Lenának hívnak, tizenhat éves vagyok, és Berlinben lakom."
+    ],
+    [
+     "Ich wohne mit meiner Familie in einer kleinen Wohnung im dritten Stock.",
+     "A családommal egy kis lakásban lakom a harmadik emeleten."
+    ],
+    [
+     "Meine Mutter Julia ist Biologin und arbeitet in einem Labor.",
+     "Az anyukám, Julia, biológus, és egy laborban dolgozik."
+    ],
+    [
+     "Sie untersucht Zellen und trägt immer einen weißen Kittel.",
+     "Sejteket vizsgál, és mindig fehér köpenyt hord."
+    ],
+    [
+     "Mein Vater Thomas ist Musiklehrer und spielt Klavier und Gitarre.",
+     "Az apukám, Thomas, zenetanár, és zongorázik meg gitározik."
+    ],
+    [
+     "Mein Bruder Paul ist dreizehn und hat immer sein Handy in der Hand.",
+     "Az öcsém, Paul, tizenhárom éves, és mindig a kezében van a telefonja."
+    ],
+    [
+     "Er fotografiert alles: das Essen, die Leute, die Katzen auf der Straße.",
+     "Mindent lefényképez: az ételt, az embereket, az utcai macskákat."
+    ],
+    [
+     "Und ich? Ich lese gern Krimis.",
+     "És én? Én szívesen olvasok krimit."
+    ],
+    [
+     "Ich lese jede Woche einen Krimi, manchmal zwei.",
+     "Minden héten elolvasok egy krimit, néha kettőt."
+    ],
+    [
+     "Ich möchte einmal Detektivin werden, wie in meinen Büchern.",
+     "Egyszer nyomozó szeretnék lenni, mint a könyveimben."
+    ],
+    [
+     "Im Sommer haben wir einen großen Plan: eine Reise durch Deutschland.",
+     "Nyáron nagy tervünk van: egy utazás Németországon át."
+    ],
+    [
+     "Zuerst Leipzig, dann Dresden und München, und am Ende Hamburg.",
+     "Először Lipcse, aztán Drezda és München, a végén pedig Hamburg."
+    ],
+    [
+     "In Hamburg gibt es ein Konzert in der Elbphilharmonie.",
+     "Hamburgban koncert lesz az Elbphilharmonie-ban."
+    ],
+    [
+     "Mein Vater hat die Tickets schon gekauft.",
+     "Az apukám már megvette a jegyeket."
+    ],
+    [
+     "Aber diese Geschichte beginnt nicht auf der Reise.",
+     "De ez a történet nem az utazáson kezdődik."
+    ],
+    [
+     "Sie beginnt an einem Sonntag im Mauerpark.",
+     "Egy vasárnap kezdődik, a Mauerparkban."
+    ],
+    [
+     "Am Sonntag gibt es im Mauerpark einen großen Flohmarkt.",
+     "Vasárnaponként nagy bolhapiac van a Mauerparkban."
+    ],
+    [
+     "Es gibt dort viele Leute, Musik und alte Sachen: Bücher, Lampen, Schuhe, Bilder.",
+     "Sok ember van ott, zene és régi holmik: könyvek, lámpák, cipők, képek."
+    ],
+    [
+     "Mein Vater sucht immer alte Noten.",
+     "Az apukám mindig régi kottákat keres."
+    ],
+    [
+     "Er sagt: „In alten Noten gibt es Lieder, die niemand kennt.“",
+     "Azt mondja: „A régi kottákban olyan dalok vannak, amelyeket senki sem ismer.”"
+    ],
+    [
+     "An diesem Sonntag ist es sehr warm.",
+     "Azon a vasárnapon nagyon meleg van."
+    ],
+    [
+     "Paul hat Durst, und ich habe Hunger.",
+     "Paul szomjas, én pedig éhes vagyok."
+    ],
+    [
+     "„Noch zehn Minuten“, sagt mein Vater. „Nur zehn Minuten!“",
+     "– Még tíz perc – mondja az apukám. – Csak tíz perc!"
+    ],
+    [
+     "An einem kleinen Tisch neben einem Café sitzt eine alte Frau mit vielen Büchern.",
+     "Egy kis asztalnál, egy kávézó mellett, egy idős asszony ül sok könyvvel."
+    ],
+    [
+     "Mein Vater sieht ein blaues Heft und macht es auf.",
+     "Az apukám meglát egy kék füzetet, és kinyitja."
+    ],
+    [
+     "Es ist ein Notenheft, sehr alt, mit Liedern von Hand geschrieben.",
+     "Egy kottafüzet, nagyon régi, kézzel írt dalokkal."
+    ],
+    [
+     "Auf der ersten Seite steht: „Lieder von Clara Wendt. Leipzig, 1972.“",
+     "Az első oldalon ez áll: „Clara Wendt dalai. Lipcse, 1972.”"
+    ],
+    [
+     "„Schau mal, Lena!“, sagt er. „Das ist wunderbar!“",
+     "– Nézd csak, Lena! – mondja. – Ez csodálatos!"
+    ],
+    [
+     "„Was kostet das?“, fragt er.",
+     "– Mennyibe kerül? – kérdezi."
+    ],
+    [
+     "„Fünf Euro“, sagt die Frau.",
+     "– Öt euró – mondja az asszony."
+    ],
+    [
+     "Mein Vater bezahlt und legt das Heft glücklich in seine Tasche.",
+     "Az apukám fizet, és boldogan beteszi a füzetet a táskájába."
+    ],
+    [
+     "Aber in diesem Moment kommt ein großer Mann mit Sonnenbrille und einem schwarzen Hut.",
+     "De abban a pillanatban odajön egy magas férfi napszemüvegben és fekete kalapban."
+    ],
+    [
+     "Er sieht das Heft in der Tasche und wird nervös.",
+     "Meglátja a füzetet a táskában, és ideges lesz."
+    ],
+    [
+     "„Entschuldigung, das Heft ist für mich. Ich suche es schon lange.“",
+     "– Elnézést, az a füzet nekem kell. Már régóta keresem."
+    ],
+    [
+     "„Das tut mir leid“, sagt mein Vater, „aber ich habe es schon gekauft.“",
+     "– Sajnálom – mondja az apukám –, de már megvettem."
+    ],
+    [
+     "„Ich gebe Ihnen fünfzig Euro.“",
+     "– Ötven eurót adok érte."
+    ],
+    [
+     "Mein Vater ist überrascht. Fünfzig Euro für ein Heft für fünf Euro?",
+     "Az apukám meglepődik. Ötven euró egy öteurós füzetért?"
+    ],
+    [
+     "„Nein, danke. Es ist für meine Schule.“",
+     "– Nem, köszönöm. Az iskolámnak kell."
+    ],
+    [
+     "„Hundert Euro. Zweihundert.“",
+     "– Száz euró. Kétszáz."
+    ],
+    [
+     "Paul macht sein Handy aus. Ich mache mein Buch zu. Das ist sehr interessant.",
+     "Paul kikapcsolja a telefonját. Én becsukom a könyvemet. Ez nagyon érdekes."
+    ],
+    [
+     "„Es ist nicht zu verkaufen“, sagt mein Vater und lächelt.",
+     "– Nem eladó – mondja az apukám, és mosolyog."
+    ],
+    [
+     "Der Mann lächelt nicht. Er geht schnell weg und sagt nicht tschüss.",
+     "A férfi nem mosolyog. Gyorsan elmegy, el sem köszön."
+    ],
+    [
+     "Aber vorher sieht er uns lange an, einen nach dem anderen.",
+     "De előtte hosszan ránk néz, egyikünkre a másik után."
+    ],
+    [
+     "Paul macht natürlich ein Foto von ihm.",
+     "Paul persze lefényképezi."
+    ],
+    [
+     "„Wer ist das?“, frage ich.",
+     "– Ki ez? – kérdezem."
+    ],
+    [
+     "„Ich weiß es nicht“, sagt mein Vater. „Vielleicht ein Sammler. Auf dem Flohmarkt gibt es komische Leute.“",
+     "– Nem tudom – mondja az apukám. – Talán egy gyűjtő. A bolhapiacon furcsa emberek vannak."
+    ],
+    [
+     "Wir fahren mit der U-Bahn nach Hause.",
+     "Metróval megyünk haza."
+    ],
+    [
+     "Zu Hause kocht meine Mutter Nudeln, denn am Sonntag kocht sie.",
+     "Otthon az anyukám tésztát főz, mert vasárnap ő főz."
+    ],
+    [
+     "Beim Essen sprechen wir über den Mann mit dem schwarzen Hut.",
+     "Evés közben a fekete kalapos férfiról beszélgetünk."
+    ],
+    [
+     "„Zweihundert Euro?“, sagt meine Mutter. „Dann verkauf das Heft doch, Thomas!“",
+     "– Kétszáz euró? – mondja az anyukám. – Akkor add el a füzetet, Thomas!"
+    ],
+    [
+     "Alle lachen.",
+     "Mindenki nevet."
+    ],
+    [
+     "Am Nachmittag setzt sich mein Vater mit dem Heft ans Klavier.",
+     "Délután az apukám leül a füzettel a zongorához."
+    ],
+    [
+     "Er spielt ein Lied von Clara Wendt. Es ist langsam und ein bisschen traurig.",
+     "Eljátssza Clara Wendt egyik dalát. Lassú és kicsit szomorú."
+    ],
+    [
+     "Zwischen den Seiten gibt es alte Fotos und trockene Blumen.",
+     "A lapok között régi fényképek és szárított virágok vannak."
+    ],
+    [
+     "Auf der letzten Seite ist die Schrift anders: schnell und nervös.",
+     "Az utolsó oldalon más a kézírás: gyors és ideges."
+    ],
+    [
+     "Es ist kein Lied. Es ist eine Liste mit Städten: „Leipzig – Dresden – München – Hamburg“.",
+     "Ez nem dal. Ez egy lista városokkal: „Lipcse – Drezda – München – Hamburg”."
+    ],
+    [
+     "„Papa!“, sage ich. „Das sind die Städte von unserer Reise!“",
+     "– Apa! – mondom. – Ezek az utazásunk városai!"
+    ],
+    [
+     "Mein Vater sagt nichts. Er sieht das Heft lange an.",
+     "Az apukám nem szól semmit. Hosszan nézi a füzetet."
+    ],
+    [
+     "Er macht das Heft zu, und etwas fällt auf den Boden.",
+     "Becsukja a füzetet, és valami leesik a földre."
+    ],
+    [
+     "Es ist ein kleiner, alter Schlüssel aus dunklem Metall.",
+     "Egy kicsi, régi kulcs, sötét fémből."
+    ],
+    [
+     "Am Schlüssel ist ein Zettel. Darauf steht: „Leipzig. Thomaskirche. Bank 7. Für Mia.“",
+     "A kulcson egy cetli van. Ez áll rajta: „Lipcse. Tamás-templom. 7-es pad. Miának.”"
+    ],
+    [
+     "„Wer ist Mia?“, fragt Paul.",
+     "– Ki az a Mia? – kérdezi Paul."
+    ],
+    [
+     "Niemand weiß es.",
+     "Senki sem tudja."
+    ],
+    [
+     "In der Nacht, um zwölf Uhr, klingelt das Telefon.",
+     "Éjjel tizenkét órakor megszólal a telefon."
+    ],
+    [
+     "Mein Vater geht ran. Eine Männerstimme sagt langsam:",
+     "Az apukám felveszi. Egy férfihang lassan azt mondja:"
+    ],
+    [
+     "„Sie haben mein Heft. Und ich weiß, wo Sie wohnen.“",
+     "– Önöknél van a füzetem. És tudom, hol laknak."
+    ]
+   ],
+   "words": [
+    {
+     "w": "der Flohmarkt",
+     "hu": "bolhapiac",
+     "pr": "FLÓ-markt",
+     "mem": "„bolha-markt”: a Floh bolha – a piacon a régi holmik között ugrál."
+    },
+    {
+     "w": "die Noten (Pl.)",
+     "hu": "kotta",
+     "pr": "NÓ-ten",
+     "mem": "rokon: nóta – a kottából szól a nóta."
+    },
+    {
+     "w": "das Notenheft",
+     "hu": "kottafüzet",
+     "pr": "NÓ-ten-heft",
+     "mem": "„nóta-hefte”: a nóták a füzetbe (Heft) vannak hefteve, fűzve."
+    },
+    {
+     "w": "die Sonnenbrille",
+     "hu": "napszemüveg",
+     "pr": "ZON-nen-bril-le",
+     "mem": "„Sonne + Brille”: nap + szemüveg – a briliáns napfény ellen."
+    },
+    {
+     "w": "der Hut",
+     "hu": "kalap",
+     "pr": "HÚT",
+     "mem": "„hűt”: a kalap hűti a fejet a melegben."
+    },
+    {
+     "w": "nervös",
+     "hu": "ideges",
+     "pr": "ner-VÖSZ",
+     "mem": "rokon: nervózus – a férfi ideges lesz."
+    },
+    {
+     "w": "überrascht",
+     "hu": "meglepett",
+     "pr": "ü-ber-RASST",
+     "mem": "„über-rest”: a maradékon (Rest) is túl (über) – ennyit kínál? Apa meglepődik."
+    },
+    {
+     "w": "verkaufen",
+     "hu": "eladni",
+     "pr": "fer-KAU-fen",
+     "mem": "kaufen = venni, ver- = el-: verkaufen = eladni."
+    },
+    {
+     "w": "lächeln",
+     "hu": "mosolyogni",
+     "pr": "LE-heln",
+     "mem": "„lé-hely”: a lé helyén mosolygós citrom – apa mosolyog."
+    },
+    {
+     "w": "der Sammler",
+     "hu": "gyűjtő",
+     "pr": "ZAM-ler",
+     "mem": "„szám-ler”: számokat lerak, gyűjt – sammeln = gyűjteni."
+    },
+    {
+     "w": "komisch",
+     "hu": "furcsa",
+     "pr": "KÓ-mis",
+     "mem": "rokon: komikus – furcsa, kicsit nevetséges."
+    },
+    {
+     "w": "trocken",
+     "hu": "száraz",
+     "pr": "TROK-ken",
+     "mem": "„trotty-ken”: a száraz virág trotyogva, zörögve törik."
+    },
+    {
+     "w": "der Zettel",
+     "hu": "cetli",
+     "pr": "CET-tel",
+     "mem": "„cetli”: a magyar cetli szó éppen ebből a német szóból lett!"
+    },
+    {
+     "w": "fallen (fällt)",
+     "hu": "esni (esik)",
+     "pr": "FAL-len (FELT)",
+     "mem": "rokon: fall (angol) – a kulcs leesik."
+    },
+    {
+     "w": "die Stimme",
+     "hu": "hang (emberi)",
+     "pr": "STIM-me",
+     "mem": "„stimmel”: a hang stimmel, azaz hangol – Stimme = hang."
+    }
+   ],
+   "quiz": [
+    "Was ist der Beruf von Lenas Mutter?",
+    "Was kauft der Vater auf dem Flohmarkt und was kostet es?",
+    "Wie viel Geld bietet der Mann mit dem Hut?",
+    "Was steht auf der letzten Seite des Heftes?",
+    "Was sagt die Stimme am Telefon?"
+   ],
+   "gram": [
+    {
+     "t": "Jelen idős mesélés",
+     "d": "Lena jelen időben meséli a történetet: Ich wohne in Berlin. Mein Vater sieht ein Heft und macht es auf. – Így izgalmasabb."
+    },
+    {
+     "t": "Elváló igék",
+     "d": "aufmachen → Er macht das Heft auf. zumachen → Ich mache mein Buch zu. Az igekötő a mondat végére kerül."
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "Der Zug nach Leipzig",
+   "title_hu": "A lipcsei vonat",
+   "sents": [
+    [
+     "Mein Vater legt das Telefon weg und sieht uns an.",
+     "Az apukám leteszi a telefont, és ránk néz."
+    ],
+    [
+     "„Wer war das?“, fragt meine Mutter.",
+     "– Ki volt az? – kérdezi az anyukám."
+    ],
+    [
+     "„Ich weiß es nicht. Ein Mann. Er sagt, wir haben sein Heft.“",
+     "– Nem tudom. Egy férfi. Azt mondja, nálunk van a füzete."
+    ],
+    [
+     "„Der Mann mit dem Hut!“, sage ich.",
+     "– A kalapos férfi! – mondom."
+    ],
+    [
+     "„Aber woher kennt er unsere Nummer? Und woher weiß er, wo wir wohnen?“",
+     "– De honnan tudja a számunkat? És honnan tudja, hol lakunk?"
+    ],
+    [
+     "Niemand hat eine Antwort.",
+     "Senkinek sincs válasza."
+    ],
+    [
+     "Mein Vater schließt die Tür ab und macht das Licht aus.",
+     "Az apukám bezárja az ajtót, és lekapcsolja a villanyt."
+    ],
+    [
+     "Aber ich kann nicht schlafen.",
+     "De én nem tudok aludni."
+    ],
+    [
+     "Ich denke an das Heft, an den Schlüssel und an Mia.",
+     "A füzetre, a kulcsra és Miára gondolok."
+    ],
+    [
+     "Ich lese seit vielen Jahren Krimis, und ich weiß eins: Das ist nicht normal.",
+     "Évek óta olvasok krimiket, és egyet tudok: ez nem normális."
+    ],
+    [
+     "Um drei Uhr in der Nacht höre ich ein Geräusch auf der Straße.",
+     "Hajnali háromkor zajt hallok az utcán."
+    ],
+    [
+     "Ich sehe aus dem Fenster.",
+     "Kinézek az ablakon."
+    ],
+    [
+     "Vor unserem Haus steht ein schwarzes Auto.",
+     "A házunk előtt egy fekete autó áll."
+    ],
+    [
+     "Im Auto sitzt eine Person, aber ich sehe das Gesicht nicht.",
+     "Az autóban ül valaki, de az arcát nem látom."
+    ],
+    [
+     "Das Auto wartet zehn Minuten, zwanzig Minuten.",
+     "Az autó vár tíz percet, húsz percet."
+    ],
+    [
+     "Dann fährt es langsam weg.",
+     "Aztán lassan elhajt."
+    ],
+    [
+     "Am Morgen fährt mein Vater zu seiner Schule.",
+     "Reggel az apukám bemegy az iskolájába."
+    ],
+    [
+     "Um neun Uhr ruft er an. Seine Stimme ist komisch.",
+     "Kilenckor telefonál. Furcsa a hangja."
+    ],
+    [
+     "„Jemand war in meinem Musikzimmer“, sagt er.",
+     "– Valaki járt a zenetermemben – mondja."
+    ],
+    [
+     "„Alle Noten liegen auf dem Boden. Aber es fehlt nichts.“",
+     "– Az összes kotta a földön hever. De nem hiányzik semmi."
+    ],
+    [
+     "„Sie suchen das blaue Heft“, sage ich. „Und es ist nicht da.“",
+     "– A kék füzetet keresik – mondom. – És az nincs ott."
+    ],
+    [
+     "Das stimmt: Das Heft ist zu Hause, in der Tasche von meinem Vater.",
+     "Ez igaz: a füzet itthon van, az apukám táskájában."
+    ],
+    [
+     "Dieses Mal ruft meine Mutter die Polizei an.",
+     "Ezúttal az anyukám felhívja a rendőrséget."
+    ],
+    [
+     "Eine Stunde später kommt eine junge Polizistin, Kommissarin Weber.",
+     "Egy órával később megérkezik egy fiatal rendőrnő, Weber felügyelő."
+    ],
+    [
+     "Sie hört die Geschichte an und schreibt alles in ein kleines Buch.",
+     "Végighallgatja a történetet, és mindent leír egy kis könyvbe."
+    ],
+    [
+     "„Darf ich das Heft sehen?“, fragt sie.",
+     "– Megnézhetem a füzetet? – kérdezi."
+    ],
+    [
+     "Meine Mutter gibt ihr das Heft und den Schlüssel.",
+     "Az anyukám odaadja neki a füzetet és a kulcsot."
+    ],
+    [
+     "Die Kommissarin sieht alles lange an.",
+     "A felügyelő hosszan nézi az egészet."
+    ],
+    [
+     "„Clara Wendt …“, sagt sie. „Den Namen kenne ich.“",
+     "– Clara Wendt… – mondja. – Ismerem ezt a nevet."
+    ],
+    [
+     "„Wer ist das?“, frage ich.",
+     "– Ki az? – kérdezem."
+    ],
+    [
+     "„Eine bekannte Sängerin aus Leipzig. Sie ist letztes Jahr gestorben, sehr alt.“",
+     "– Egy ismert lipcsei énekesnő. Tavaly halt meg, nagyon idősen."
+    ],
+    [
+     "Die Kommissarin macht Fotos von dem Heft und dem Schlüssel.",
+     "A felügyelő lefényképezi a füzetet és a kulcsot."
+    ],
+    [
+     "„Sie können das Heft behalten“, sagt sie. „Aber bitte seien Sie vorsichtig.“",
+     "– A füzetet megtarthatják – mondja. – De kérem, legyenek óvatosak."
+    ],
+    [
+     "„Und wenn Sie den Mann sehen, rufen Sie mich an.“",
+     "– És ha meglátják a férfit, hívjanak fel."
+    ],
+    [
+     "Sie gibt uns ihre Karte und geht.",
+     "Odaadja a névjegykártyáját, és elmegy."
+    ],
+    [
+     "„Und was machen wir jetzt mit der Reise?“, fragt Paul.",
+     "– És most mi lesz az utazással? – kérdezi Paul."
+    ],
+    [
+     "Unsere Reise beginnt morgen. Wir haben das Hotel in Leipzig und die Fahrkarten für den Zug.",
+     "Az utazásunk holnap kezdődik. Megvan a szállodánk Lipcsében és a vonatjegyeink."
+    ],
+    [
+     "„Wir fahren“, sagt mein Vater. „Es ist besser, nicht in Berlin zu sein.“",
+     "– Megyünk – mondja az apukám. – Jobb, ha nem vagyunk Berlinben."
+    ],
+    [
+     "Aber ich weiß noch etwas: Mein Vater will die Thomaskirche sehen.",
+     "De én mást is tudok: az apukám látni akarja a Tamás-templomot."
+    ],
+    [
+     "Ich sehe es in seinen Augen.",
+     "Látom a szemén."
+    ],
+    [
+     "Am Abend kommt Paul mit seinem Handy in mein Zimmer.",
+     "Este Paul bejön a szobámba a telefonjával."
+    ],
+    [
+     "„Lena, schau mal dieses Foto an.“",
+     "– Lena, nézd meg ezt a képet."
+    ],
+    [
+     "Es ist das Foto vom Flohmarkt: der Mann mit dem Hut und der Sonnenbrille.",
+     "Ez a bolhapiacon készült kép: a férfi a kalappal és a napszemüveggel."
+    ],
+    [
+     "„Das kenne ich schon“, sage ich.",
+     "– Ezt már ismerem – mondom."
+    ],
+    [
+     "„Nein, schau hinter den Mann.“",
+     "– Nem, nézd, mi van a férfi mögött."
+    ],
+    [
+     "Hinter dem Mann, neben dem Café, steht eine junge Frau.",
+     "A férfi mögött, a kávézó mellett, egy fiatal nő áll."
+    ],
+    [
+     "Sie ist vielleicht zwanzig, hat kurze Haare und eine grüne Jacke.",
+     "Talán húszéves, rövid haja van és zöld kabátja."
+    ],
+    [
+     "Sie sieht nicht die Bücher an. Sie sieht den Mann an.",
+     "Nem a könyveket nézi. A férfit nézi."
+    ],
+    [
+     "„Und jetzt schau dieses Foto an“, sagt Paul.",
+     "– És most nézd ezt a képet – mondja Paul."
+    ],
+    [
+     "Es ist ein Foto von heute Morgen, von unserem Balkon.",
+     "Ez egy ma reggeli kép, az erkélyünkről."
+    ],
+    [
+     "Unten auf der Straße, vor unserem Haus, steht dieselbe Frau.",
+     "Lent az utcán, a házunk előtt, ugyanaz a nő áll."
+    ],
+    [
+     "Sie sieht zu unserem Fenster hoch.",
+     "Felnéz az ablakunkra."
+    ],
+    [
+     "„Ist das Mia?“, fragt Paul.",
+     "– Ő Mia? – kérdezi Paul."
+    ],
+    [
+     "„Ich weiß es nicht“, sage ich. „Aber das ist eine gute Frage.“",
+     "– Nem tudom – mondom. – De ez jó kérdés."
+    ],
+    [
+     "Am nächsten Morgen fahren wir zum Hauptbahnhof.",
+     "Másnap reggel kimegyünk a főpályaudvarra."
+    ],
+    [
+     "Unser Zug nach Leipzig fährt um neun Uhr von Gleis drei ab.",
+     "A lipcsei vonatunk kilenckor indul a hármas vágányról."
+    ],
+    [
+     "Der Zug hat natürlich zwanzig Minuten Verspätung.",
+     "A vonat persze húsz percet késik."
+    ],
+    [
+     "Endlich sitzen wir im Zug. Ich sitze am Fenster.",
+     "Végre ülünk a vonaton. Én az ablak mellett ülök."
+    ],
+    [
+     "Mein Vater hat die Tasche mit dem Heft auf dem Schoß.",
+     "Az apukám ölében van a táska a füzettel."
+    ],
+    [
+     "Paul schläft schon, und meine Mutter liest.",
+     "Paul már alszik, az anyukám pedig olvas."
+    ],
+    [
+     "Nach zehn Minuten geht die Tür auf.",
+     "Tíz perc múlva kinyílik az ajtó."
+    ],
+    [
+     "Ein großer Mann kommt herein. Er trägt einen schwarzen Hut.",
+     "Egy magas férfi lép be. Fekete kalap van rajta."
+    ],
+    [
+     "Er sieht uns an und lächelt.",
+     "Ránk néz, és mosolyog."
+    ],
+    [
+     "„Entschuldigung“, sagt er. „Ist hier noch frei?“",
+     "– Elnézést – mondja. – Szabad még ez a hely?"
+    ]
+   ],
+   "words": [
+    {
+     "w": "die Antwort",
+     "hu": "válasz",
+     "pr": "ANT-vort",
+     "mem": "„ant-word”: a válasz egy szó (word) – de senkinek sincs."
+    },
+    {
+     "w": "abschließen (schließt ab)",
+     "hu": "bezárni (kulccsal)",
+     "pr": "AP-slí-szen",
+     "mem": "„ab-slussz”: az ajtót lezárjuk, slussz, vége."
+    },
+    {
+     "w": "das Geräusch",
+     "hu": "zaj",
+     "pr": "ge-ROJS",
+     "mem": "„ge-rojs”: rajzás, zsongás – éjjel zaj az utcán."
+    },
+    {
+     "w": "das Gesicht",
+     "hu": "arc",
+     "pr": "ge-ZIHT",
+     "mem": "„ge-sicht”: sehen = látni – az arc az, amit látunk."
+    },
+    {
+     "w": "warten (wartet)",
+     "hu": "várni (vár)",
+     "pr": "VAR-ten",
+     "mem": "„vár-ten”: a magyar várni-hoz hasonló – az autó vár."
+    },
+    {
+     "w": "fehlen (fehlt)",
+     "hu": "hiányozni (hiányzik)",
+     "pr": "FÉ-len",
+     "mem": "„fél-len”: fél – a fele hiányzik."
+    },
+    {
+     "w": "die Polizistin",
+     "hu": "rendőrnő",
+     "pr": "po-li-CISZ-tin",
+     "mem": "rokon: policista – női alak -in végződéssel."
+    },
+    {
+     "w": "bekannt",
+     "hu": "ismert, híres",
+     "pr": "be-KANT",
+     "mem": "„be-kant”: kennen = ismerni – akit mindenki ismer."
+    },
+    {
+     "w": "gestorben",
+     "hu": "meghalt",
+     "pr": "ge-STOR-ben",
+     "mem": "„ge-stornó”: az élet sztornózva – meghalt."
+    },
+    {
+     "w": "behalten",
+     "hu": "megtartani",
+     "pr": "be-HAL-ten",
+     "mem": "„be-halt”: halten = tartani – megtartjuk."
+    },
+    {
+     "w": "vorsichtig",
+     "hu": "óvatos",
+     "pr": "FÓR-zih-tih",
+     "mem": "„előre-látó”: vor = előre, Sicht = látás – aki előre néz, óvatos."
+    },
+    {
+     "w": "das Auge (die Augen)",
+     "hu": "szem",
+     "pr": "AU-ge",
+     "mem": "„au-gé”: au! – a szembe ment valami."
+    },
+    {
+     "w": "dieselbe",
+     "hu": "ugyanaz (nőnemű)",
+     "pr": "dí-ZEL-be",
+     "mem": "„dí-zelbe”: die + selbe – ugyanaz a nő."
+    },
+    {
+     "w": "der Hauptbahnhof",
+     "hu": "főpályaudvar",
+     "pr": "HAUPT-bán-hóf",
+     "mem": "Haupt = fő, Bahnhof = pályaudvar – a főpályaudvar."
+    },
+    {
+     "w": "der Schoß",
+     "hu": "öl",
+     "pr": "SÓSZ",
+     "mem": "„sós”: a sós perec az ölében – a táska is ott van."
+    }
+   ],
+   "quiz": [
+    "Was sieht Lena um drei Uhr in der Nacht?",
+    "Was ist in der Schule von Lenas Vater passiert?",
+    "Wer ist Clara Wendt?",
+    "Was zeigen die Fotos von Paul?",
+    "Wer kommt im Zug zu der Familie?"
+   ],
+   "gram": [
+    {
+     "t": "Perfekt: haben / sein + 3. alak",
+     "d": "Mein Vater hat die Tickets gekauft. Sie ist letztes Jahr gestorben. – Változásnál, mozgásnál sein."
+    },
+    {
+     "t": "Módbeli ige + ige a végén",
+     "d": "Ich kann nicht schlafen. Darf ich das Heft sehen? Mein Vater will die Thomaskirche sehen."
+    }
+   ]
+  }
+ ]
+}
