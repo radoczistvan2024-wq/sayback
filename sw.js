@@ -1,8 +1,8 @@
 // Sayback Island – spanyol – service worker
-// Spanyol V9
-const CACHE = 'spanyolsziget-v9-1';
+// Spanyol V12
+const CACHE = 'spanyolsziget-v12-1';
 const SUPABASE_JS = 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js';
-const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'bg-head.jpg', 'bg-done.jpg'];
+const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'bg-head.jpg', 'bg-done.jpg', 'bg-full.jpg'];
 
 self.addEventListener('install', e => {
   e.waitUntil((async () => {
